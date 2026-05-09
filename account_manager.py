@@ -92,10 +92,7 @@ def load_accounts_by_range(start: int, end: int) -> list["Account"]:
             continue
         acc = Account(index=idx, login=email, senha=password)
         if not acc.profile_dir.exists():
-            _log.warning(
-                f"[{idx:02d}] Pasta '{acc.profile_dir}' não encontrada — pulando conta"
-            )
-            continue
+            _log.info(f"[{idx:02d}] Pasta '{acc.profile_dir}' não encontrada — será criada no primeiro login")
         accounts.append(acc)
 
     accounts.sort(key=lambda a: a.index)

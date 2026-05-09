@@ -5,7 +5,7 @@ from pathlib import Path
 # =============================================================================
 
 # --- Navegadores ---
-HEADLESS         = False   # False = Chrome visível (Windows precisa para login Google)
+HEADLESS         = True    # True = --headless=new | False = Chrome visível
 USE_PROXY        = False   # True = roteia tráfego do jogo pelo WebShare (proxies.txt)
 MAX_ACCOUNTS     = 15      # Quantas contas usar (máx. 50 disponíveis)
 LAUNCH_BATCH     = 1       # Quantos browsers abrir por vez (evita pico de RAM)
